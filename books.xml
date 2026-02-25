@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+
+<!DOCTYPE books SYSTEM "books.dtd">
+
+<books>
+    <book>
+        <title>Introduction to Algorithms</title>
+        <author>Thomas H. Cormen</author>
+        <isbn>9780262033848</isbn>
+        <publisher>MIT Press</publisher>
+        <edition>3</edition>
+        <price>850</price>
+    </book>
+
+    <book>
+        <title>Computer Networks</title>
+        <author>Andrew S. Tanenbaum</author>
+        <isbn>9780132126953</isbn>
+        <publisher>Pearson</publisher>
+        <edition>5</edition>
+        <price>720</price>
+    </book>
+</books>
